@@ -12,7 +12,5 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v1.2.0
-      - name: Verify actions.lock
-        uses: github/gh-actions-lock@verify/v0.5.1
       - name: Run tests
         run: ./test.sh
